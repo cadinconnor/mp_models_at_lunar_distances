@@ -5,9 +5,9 @@ Required packages: numpy, pandas, matplotlib, scipy, pyspedas, tqdm (if you want
 
 Run commands from the repository directory
 
-'plotting.py'
-    - Set 'save_plots = True' to save PDFs in 'figures/'
-    - Uncomment the 'print_error_statistics' call to print statistics on solar wind inputs and model performances
+'plotting.py'\n
+    - Set 'save_plots = True' to save PDFs in 'figures/'\n
+    - Uncomment the 'print_error_statistics' call to print statistics on solar wind inputs and model performances\n
     - Comment out any figures you want to skip at the bottom of the file. *'plot_example_crossing' for Figure 2 requires locally cached THEMIS-B ESA and FGM data for February 4–5, 2012. If you do not have these files, change no_update keyword to False in lines 123 and 125. Otherwise, simply comment out the 'plot_example_crossing' call.* 
     
     
