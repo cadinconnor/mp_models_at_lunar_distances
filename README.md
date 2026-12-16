@@ -1,5 +1,5 @@
 ## Magnetopause Model Performances at Lunar Distances
-Author Email: cmconnor@bu.edu
+cmconnor@bu.edu
 
 This repository compares the Shue98, Lin10 and Lu11 magnetopause models using 663 THEMIS-ARTEMIS P1 crossings. Error files are provided but can be regenerated using mp_eval_main.py and compare_bz_inputs.py
 
