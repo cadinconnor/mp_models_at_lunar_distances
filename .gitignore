@@ -1,4 +1,5 @@
 /figures
 /__pycache__
 local_data/.DS_Store
-/local_data
+local_data.zip
+/local_data/lunar_ephem
