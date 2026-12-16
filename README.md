@@ -15,7 +15,7 @@ Run commands from the repository directory
 
 
 'local_data/'
-- Contains the crossing list, OMNI solar wind data, lunar positions, storm intervals and model results.
+- Contains the crossing list, storm intervals and model results.
 
 
 'boundary_models.py'
